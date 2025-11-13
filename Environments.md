@@ -1,4 +1,17 @@
-# Environments
+# Default .env file
+
+```ini
+NGINX_PORT=80
+
+MYSQL_PASSWORD=RootPassword
+MYSQL_HOST=mysql
+PASSWORD_SALT=bHchLzC3B99Ss1213127fdw876EDghc2gkDdtg
+
+MEMCACHED_HOST=memcached
+
+```
+
+# All available environments
 
 | Environment                  |  Default             |   Type   | Description                   |
 |------------------------------|:--------------------:|:--------:|-------------------------------|
