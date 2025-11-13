@@ -86,7 +86,7 @@ WORKER_KEY_HASH=
 |------------------------------|:--------:|:--------:|------------------------------------------------------------|
 | ---------------------------- | -------- | -------- | ---------------------------------------------------------- |
 | TZ                           | UTC      | string   | Timezone                                                   |
-| SERVER_HOST                  |          | string   | Your Server URL                                            |
+| SERVER_HOST                  |          | string   | Your Server URL (https://monitoring.example.com/)          |
 | WORKER_KEY_HASH              |          | string   | Your Worker hash                                           |
 | ---------------------------- | -------- | -------- | ---------------------------------------------------------- |
 | DEBUG                        | false    | boolean  | Debug mode                                                 |
