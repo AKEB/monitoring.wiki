@@ -1,6 +1,10 @@
-# Default .env file
+# Server Environments
+
+## Default .env file
 
 ```ini
+TZ=UTC
+
 NGINX_PORT=80
 
 MYSQL_PASSWORD=RootPassword
@@ -11,7 +15,7 @@ MEMCACHED_HOST=memcached
 
 ```
 
-# All available environments
+## All available environments
 
 | Environment                  |  Default             |   Type   | Description                   |
 |------------------------------|:--------------------:|:--------:|-------------------------------|
@@ -63,3 +67,34 @@ MEMCACHED_HOST=memcached
 | MEMCACHED_PORT               | 11211                | integer  | Memcached Port                |
 | ---------------------------- | -------------------- | -------- | ----------------------------- |
 | TELEGRAM_BOT_TOKEN           |                      | string   | Telegram Bot Token            |
+
+# Worker  Environments
+
+## Default .env file
+
+```ini
+TZ=UTC
+
+SERVER_HOST=https://monitoring.example.com/
+WORKER_KEY_HASH=
+
+```
+
+## All available environments
+
+| Environment                  |  Default |   Type   | Description                                                |
+|------------------------------|:--------:|:--------:|------------------------------------------------------------|
+| ---------------------------- | -------- | -------- | ---------------------------------------------------------- |
+| TZ                           | UTC      | string   | Timezone                                                   |
+| SERVER_HOST                  |          | string   | Your Server URL                                            |
+| WORKER_KEY_HASH              |          | string   | Your Worker hash                                           |
+| ---------------------------- | -------- | -------- | ---------------------------------------------------------- |
+| DEBUG                        | false    | boolean  | Debug mode                                                 |
+| WORKER_THREADS               | 10       | integer  | Worker threads count                                       |
+| JOBS_GET_TIMEOUT             | 10       | integer  | How often to request new data from the server (in seconds) |
+| PROXY_HOST                   |          | string   | Proxy host                                                 |
+| PROXY_TYPE                   |          | string   | Proxy type                                                 |
+| LOOP_TIMEOUT                 | 200000   | integer  | Delay in the processing loop (in milliseconds)             |
+| RESPONSE_SEND_TIMEOUT        | 10       | integer  | How often to send data to the server (in seconds)          |
+| LOGS_WRITE_TIMEOUT           | 10       | integer  | How often to write logs to the file (in seconds)           |
+
