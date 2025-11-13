@@ -1,6 +1,6 @@
 # Monitoring Project Documentation
 
-![Logo](images/icon.png)
+![Logo](https://github.com/AKEB/monitoring/blob/main/images/icon.png?raw=true)
 
 Monitoring is a powerful distributed monitoring system with a web interface, built on a "Server-Worker" architecture. The system allows you to monitor the availability and performance of your websites, services, and Docker containers from multiple geographically distributed points.
 
