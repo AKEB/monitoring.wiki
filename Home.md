@@ -33,7 +33,7 @@ The system consists of two main components:
 
 ### 1. Install the Server
 
-Deploy the Docker image `akeb/monitoring:latest` on your main server. Configure the database and environment variables (details in full documentation).
+Deploy the Docker image `akeb/monitoring:latest` on your main server. Configure the database and environment variables (details in full documentation). Default User Email: admin@admin.com and Password Admin@123
 
 ### 2. Create a Worker in UI
 
