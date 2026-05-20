@@ -23,7 +23,7 @@ The system consists of two main components:
 - Generates unique keys for workers
 - Sends notifications
 
-### Worker (akeb/mmonitoring-worker)
+### Worker (akeb/mmonitoring-worker-go)
 
 - Lightweight agent deployed on remote servers
 - Periodically polls the Server to get a list of tasks (monitors) for checking
@@ -43,7 +43,7 @@ Deploy the Docker image `akeb/monitoring:latest` on your main server. Configure 
 
 ### 3. Deploy the Worker
 
-On each server from which you want to perform monitoring, run a Docker container with the `akeb/monitoring-worker:latest` image, specifying the environment variables:
+On each server from which you want to perform monitoring, run a Docker container with the `akeb/monitoring-worker-go:latest` image, specifying the environment variables:
 
 - `SERVER_URL` - URL of your Server
 - `WORKER_KEY` - Unique key obtained in the previous step
@@ -53,7 +53,7 @@ Example command:
     docker run -d \
     -e SERVER_URL=https://your-monitoring-server.com \
     -e WORKER_KEY=your_unique_worker_key_here \
-    akeb/monitoring-worker:latest
+    akeb/monitoring-worker-go:latest
 
 ### 4. Create Your First Monitor
 
